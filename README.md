@@ -1,4 +1,4 @@
-# 🧮 Entony's Calculator
+# 🧮 Python Calculator
 
 A simple, interactive command-line calculator built with Python. It handles basic arithmetic operations with built-in error handling for invalid inputs and division by zero.
 
