@@ -11,11 +11,11 @@ def multiplicar(x, y):
 
 def dividir(x, y):
     if y == 0:
-        return "Pode dividir por zero não man!."
+        return "Não é possivel dividir por zero."
     return x / y
 
 def calculadora():
-    print("--- Bem-vindo à Entony's Calculator! ---")
+    print("--- Bem-vindo à Calculadora! ---")
     
     while True:
         print("\nEscolha a operação:")
@@ -28,7 +28,7 @@ def calculadora():
         escolha = input("Digite a opção (1/2/3/4/5): ")
         
         if escolha == '5':
-            print("Obrigado por usar a Entony's Calculator! Até logo.")
+            print("Obrigado por usar a Calculadora! Até logo.")
             break
             
         if escolha in ('1', '2', '3', '4'):
@@ -36,7 +36,7 @@ def calculadora():
                 num1 = float(input("Digite o primeiro número: "))
                 num2 = float(input("Digite o segundo número: "))
             except ValueError:
-                print("Só pode digitar número, meu patrão!.")
+                print("Só pode digitar número.")
                 continue
             
             if escolha == '1':
